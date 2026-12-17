@@ -17,5 +17,9 @@ A supervised machine learning capstone project that predicts loan eligibility ba
 
 ## How to Run the App
 ```bash
-pip install streamlit pandas numpy scikit-learn joblib
+pip install streamlit
+
+https://loan-eligibility-predictor-6gzndkn8jdwrxbtukpb9ym.streamlit.app/
+
+ pandas numpy scikit-learn joblib
 streamlit run app.py
